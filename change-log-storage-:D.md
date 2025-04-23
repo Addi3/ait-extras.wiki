@@ -33,6 +33,14 @@
 ### Items
 - Mercury Disc (was moved from ait)
 
+### New Sonics
+
+- Cane
+- 15ths Yellow
+- 15ths Red
+- 15ths Pink
+
+
 ### New Roundel Patters
 - Bamboo (door window)
 - Cherry (door window)
