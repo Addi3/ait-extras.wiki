@@ -1,0 +1,55 @@
+## Added
+---------------
+### New Exteriors 
+- Clock (grandfather)
+- Vanilla Police Box
+- Postbox
+- GhostBox (ghostbusters policebox)
+- New Bookshelf Wood Variants
+- New Classic Police Box Variants
+- New Modern Police Box Variants
+- New Booth Variant
+
+
+### New Consoles
+- New Copper Console Variants
+- New Crystalline Variant
+
+### New Interiors
+- Axos
+- Cherryblossom
+- Definitive
+- Exile
+- Industrial
+- Rebel
+- Tron
+- Undercroft
+- War Games
+
+### New Décor Blocks
+- New Monitors (8th doctors, black screen)
+- Armillary Sphere
+
+### Items
+- Mercury Disc (was moved from ait)
+
+### New Roundel Patters
+- Bamboo (door window)
+- Cherry (door window)
+- Jungle (door window)
+- Chiseled Block patterns
+- Dots
+- End Portal
+- Glazed Terracotta patterns
+- Lodestone (Symbol)
+- Spread
+ 
+### Tardis Sfxs
+- Classic; demat/mat
+- Drumless; demat
+- Fast; demat/mat
+- Minecart; demat/mat/flight
+- regen; demat
+- type70; demat/mat
+- xmas; demat (sound and animation)
+
