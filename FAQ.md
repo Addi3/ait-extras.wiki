@@ -5,9 +5,9 @@
 
 - A: This builds on top of AIT features by adding; exteriors, interiors, consoles, sonics, and more..
 
-### Q:  Why does it only work on AIT 1.2.0 and above?
+### Q:  Why does it only work on AIT 1.3.0 and above?
 
-- A:  AIT 1.2.0 is the latest accessible version (at the time) and has features that are required for the certain things to work, these features weren't present in previous versions of the mod.
+- A:  AIT 1.3.0 is the latest accessible version (at the time) and has features that are required for the certain things to work, these features weren't present in previous versions of the mod.
 
 ### Q: Will this mod be ported to forge or neoforge?
 
