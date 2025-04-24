@@ -1,5 +1,5 @@
 ## Added
----------------
+
 ### New Exteriors 
 - Clock (grandfather)
 - Vanilla Police Box
@@ -55,9 +55,9 @@
 ### Tardis Sfxs
 - Classic; demat/mat
 - Drumless; demat
-- Fast; demat/mat
+- Fast; demat/mat (includes new animations)
 - Minecart; demat/mat/flight
 - regen; demat
 - type70; demat/mat
-- xmas; demat (sound and animation)
+- xmas; demat (includes new animation)
 
