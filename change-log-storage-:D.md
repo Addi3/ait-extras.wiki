@@ -32,6 +32,7 @@
 
 ### Items
 - Mercury Disc (was moved from ait)
+- Jelly Babies
 
 ### New Sonics
 
