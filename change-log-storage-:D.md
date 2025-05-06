@@ -29,13 +29,13 @@
 ### New Décor Blocks
 - New Monitors (8th doctors, black screen)
 - Armillary Sphere
+- Hat Stands (all wood types)
 
 ### Items
 - Mercury Disc (was moved from ait)
 - Jelly Babies
 
 ### New Sonics
-
 - Cane
 - 15ths Yellow
 - 15ths Red
