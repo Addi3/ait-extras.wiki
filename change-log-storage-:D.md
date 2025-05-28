@@ -9,7 +9,7 @@
 - New Classic Police Box Variants
 - New Modern Police Box Variants
 - New Booth Variant
-
+- Origin (Type 40 TT-Capsule)
 
 ### New Consoles
 - New Copper Console Variants
@@ -34,6 +34,7 @@
 ### Items
 - Mercury Disc (was moved from ait)
 - Jelly Babies
+- Custard Cream (yes im keeping the item texture lol)
 
 ### New Sonics
 - Cane
