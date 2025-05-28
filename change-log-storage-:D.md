@@ -1,15 +1,18 @@
 ## Added
 
 ### New Exteriors 
+New Models:
 - Clock (grandfather)
 - Vanilla Police Box
 - Postbox
 - GhostBox (ghostbusters policebox)
-- New Bookshelf Wood Variants
-- New Classic Police Box Variants
-- New Modern Police Box Variants
-- New Booth Variant
 - Origin (Type 40 TT-Capsule)
+
+New Variants:
+- New Bookshelf Wood
+- New Classic Police Box
+- New Modern Police Box
+- New Booth
 
 ### New Consoles
 - New Copper Console Variants
