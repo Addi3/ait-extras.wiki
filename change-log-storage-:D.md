@@ -54,12 +54,12 @@
 - Lodestone (Symbol)
 - Spread
  
-### Tardis Sfxs
-- Classic; demat/mat
-- Drumless; demat
+### Tardis Fxs
+- Classic; demat/mat (sounds)
+- Drumless; demat (sounds)
 - Fast; demat/mat (includes new animations)
 - Minecart; demat/mat/flight
-- regen; demat
-- type70; demat/mat
+- regen; demat (sounds)
+- type70; demat/mat (sounds)
 - xmas; demat (includes new animation)
 
