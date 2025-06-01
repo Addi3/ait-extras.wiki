@@ -9,8 +9,8 @@
 
 ### Recommended Mods!
 
-- JEI (latest 1.20.1 version)[Download Here](https://modrinth.com/mod/jei/versions?g=1.20.1&l=fabric)
+- JEI (latest 1.20.1 version)[Download Here] -> (https://modrinth.com/mod/jei/versions?g=1.20.1&l=fabric)
   
 **Alternativly**
   
-- REI (latest 1.20.1 version)[Download Here](https://modrinth.com/mod/rei/versions?g=1.20.1&l=fabric)
+- REI (latest 1.20.1 version)[Download Here] -> (https://modrinth.com/mod/rei/versions?g=1.20.1&l=fabric)
