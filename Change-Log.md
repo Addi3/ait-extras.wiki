@@ -11,7 +11,7 @@ New Models:
 - GhostBox (ghostbusters policebox)
 - Origin (Type 40 TT-Capsule)
 
-New Variants:
+### New Variants:
 - New Bookshelf Wood
 - New Classic Police Box
 - New Modern Police Box
