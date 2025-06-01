@@ -1,3 +1,6 @@
+-------------
+# -1.0.0-
+ 
 ## Added
 
 ### New Exteriors 
@@ -67,4 +70,6 @@ New Variants:
 - Type70; demat/mat (sounds)
 - Xmas; demat (includes new animation)
 - Shield; hum/flight
+
+-------------
 
