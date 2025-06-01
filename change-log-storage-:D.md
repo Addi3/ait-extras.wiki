@@ -33,6 +33,7 @@ New Variants:
 - New Monitors (8th doctors, black screen)
 - Armillary Sphere
 - Hat Stands (all wood types)
+- Roof crystal (crystalline, zeiton, master variants)
 
 ### Items
 - Mercury Disc (was moved from ait)
