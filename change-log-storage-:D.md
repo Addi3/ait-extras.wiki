@@ -33,7 +33,7 @@ New Variants:
 - New Monitors (8th doctors, black screen)
 - Armillary Sphere
 - Hat Stands (all wood types)
-- Roof crystal (crystalline, zeiton, master variants)
+- Roof Crystal (crystalline, zeiton, master variants)
 
 ### Items
 - Mercury Disc (was moved from ait)
@@ -63,7 +63,8 @@ New Variants:
 - Drumless; demat (sounds)
 - Fast; demat/mat (includes new animations)
 - Minecart; demat/mat/flight
-- regen; demat (sounds)
-- type70; demat/mat (sounds)
-- xmas; demat (includes new animation)
+- Regen; demat (sounds)
+- Type70; demat/mat (sounds)
+- Xmas; demat (includes new animation)
+- Shield; hum/flight
 
