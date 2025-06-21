@@ -26,3 +26,6 @@
 
 ### When is it out / is ... update out? 
 - I don't like to set official release dates so i don't pressure / rush myself but i do post an "estimate" time on the github milestones page (here)[https://github.com/amblelabs/ait-extras/milestones].
+
+### How do i disabled the logo?
+- Just disabled the "AIT-Extras logo" resourcepack!
