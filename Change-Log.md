@@ -44,6 +44,7 @@ New Models:
 - Mercury Disc (was moved from ait)
 - Jelly Babies
 - Custard Cream (yes im keeping the item texture lol)
+- Summon Whistle
 
 ### New Sonics
 - Cane
