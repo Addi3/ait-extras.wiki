@@ -74,5 +74,10 @@ New Models:
 - Xmas; demat (includes new animation)
 - Shield; hum/flight
 
+### Build-in Resourcepacks
+- Ait-Extras logo (enabled by default)
+- Low Res textures (replaces the keys / statt remote with 2d item textures)
+- Dark GUI (replaces the TARDIS GUIs with "Dark" versions)
+
 -------------
 
