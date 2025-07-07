@@ -39,6 +39,7 @@ New Models:
 - Armillary Sphere
 - Hat Stands (all wood types)
 - Roof Crystal (crystalline, zeiton, master variants)
+- Hudolin Supports (base / top)
 
 ### Items
 - Mercury Disc (was moved from ait)
@@ -46,12 +47,15 @@ New Models:
 - Custard Cream (yes im keeping the item texture lol)
 - Summon Whistle
 
+### Ores
+- Crystalline
+- Zirconium
+
 ### New Sonics
 - Cane
 - 15ths Yellow
 - 15ths Red
 - 15ths Pink
-
 
 ### New Roundel Patters
 - Bamboo (door window)
