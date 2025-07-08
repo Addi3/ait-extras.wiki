@@ -10,13 +10,17 @@
 
 ### Will this mod be ported to forge or neoforge?
 
-- No, even though AiT has a forge version, this mod will be exclusively for fabric. Why, AiT's forge version is no longer supported and I don't feel like porting the mod everytime.
+- No, even though AiT has a forge version, this mod will be exclusively for fabric. I don't feel like porting the mod every time and have 0 idea how.
+
+### Sinytra connector support?
+
+- Ehh maybe, I will have to figure out how but i dont rly care for forge or neoforge :shrug:.
 
 ### How do i get access to betas?
-- Either via the AmbleLabs discord server's donator role OR via [Addie's kofi](https://ko-fi.com/addi3dabaddie)!
+- Either via the AmbleLabs discord server's donator role OR via [My (Addie's) kofi](https://ko-fi.com/addi3dabaddie)!
 
 ### Can you add... / How do you use...?
-- You can suggest stuff on the github issues page or on the Official AIT Extras discord, I will also answer any questions on either site!
+- You can suggest stuff on the github issues page or on the Official discord, I will also answer any questions on either site!
 
 ### Why ait-extras? 
 - I chose that becuase, A. I didn't want to use aitplus as a name again. B. ait-extras was already a thing (ish)but didn't rly go anywhere so I technically just took it over.
@@ -29,6 +33,3 @@
 
 ### How do i disabled the logo?
 - Just disabled the "AIT-Extras logo" in the resourcepack menu!
-
-### Do you have a curseforge page?
-- Nope. I don't plan to make one either, A. i dont even have an account for it. B. From what I've seen CF seems to be a bit of a pain to work with (and i don't want to have to answer annoying questions in its comments)
