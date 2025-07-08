@@ -10,6 +10,6 @@
 
 - JEI (latest fabric 1.20.1 version) -> [Download Here](https://modrinth.com/mod/jei/versions?g=1.20.1&l=fabric)
   
-**Alternativly**
+**Alternatively**
   
 - REI (latest fabric 1.20.1 version) -> [Download Here](https://modrinth.com/mod/rei/versions?g=1.20.1&l=fabric)
