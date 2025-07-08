@@ -1,5 +1,3 @@
-## Q&A
-
 ### What does this add / do?
 
 - This builds on top of AiT features by adding; custom exteriors, sonics, interiors, consoles, cosmetics, blocks, items, and decorations.
