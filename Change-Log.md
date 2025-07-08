@@ -1,4 +1,6 @@
 -------------
+![ait_extras_update_logo](https://github.com/user-attachments/assets/8c2ae57f-7e41-4b2a-814f-81290f534196)
+
 # -1.0.0-
  
 ## THIS IS THE FIRST VERSION OF THIS MOD, ISSUES ARE TO BE EXPECTED. PLEASE REPORT ANYTHING TO THE GITHUB PAGE >>> https://github.com/amblelabs/ait-extras/issues
