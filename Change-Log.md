@@ -3,7 +3,7 @@
 
 # -1.0.0-
  
-### THIS IS THE FIRST VERSION OF THIS MOD, ISSUES ARE TO BE EXPECTED. PLEASE REPORT ANYTHING TO THE GITHUB PAGE >>> https://github.com/amblelabs/ait-extras/issues
+### THIS IS THE FIRST VERSION OF THIS MOD, ISSUES ARE TO BE EXPECTED. PLEASE REPORT ANYTHING ON THE GITHUB PAGE >>> https://github.com/amblelabs/ait-extras/issues
 
 ## Added
 
