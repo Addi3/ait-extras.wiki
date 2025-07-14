@@ -46,7 +46,8 @@ New Models:
 ### Items
 - Mercury Disc (was moved from ait)
 - Jelly Babies
-- Custard Cream (yes im keeping the item texture lol)
+- Custard Cream
+- Rice Pudding
 - Summon Whistle
 
 ### Ores
