@@ -58,17 +58,6 @@ New Models:
 - 15ths Yellow
 - 15ths Red
 - 15ths Pink
-
-### New Roundel Patters
-- Bamboo (door window)
-- Cherry (door window)
-- Jungle (door window)
-- Chiseled Block patterns
-- Dots
-- End Portal
-- Glazed Terracotta patterns
-- Lodestone (Symbol)
-- Spread
  
 ### Tardis Fxs
 - Classic; demat/mat (sounds)
@@ -87,3 +76,15 @@ New Models:
 
 -------------
 
+# -1.1.0-
+
+### New Roundel Patters
+- Bamboo (door window)
+- Cherry (door window)
+- Jungle (door window)
+- Chiseled Block patterns
+- Dots
+- End Portal
+- Glazed Terracotta patterns
+- Lodestone (Symbol)
+- Spread
