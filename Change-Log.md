@@ -21,10 +21,6 @@ New Models:
 - New Modern Police Box
 - New Booth
 
-### New Consoles
-- New Copper Console Variants
-- New Crystalline Variant
-
 ### New Interiors
 - Axos
 - Cherryblossom
