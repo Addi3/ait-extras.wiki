@@ -83,7 +83,8 @@ New Models:
 
 ## Fixes
 
--Hatstand item textures are now 16x16 not 16x18 (nice one krang smh)
+- Hatstand item textures are now 16x16 not 16x18 (nice one krang smh)
+- Hudolin support top (rotation is now more accurate)
 
 
 
