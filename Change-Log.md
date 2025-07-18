@@ -73,7 +73,25 @@ New Models:
 
 -------------
 
+# -1.0.1-
+
+## Changed
+
+- Hudolin support textures
+- Hudolin monitor textures
+- Seal of rassilon textures
+
+## Fixes
+
+-Hatstand item textures are now 16x16 not 16x18 (nice one krang smh)
+
+
+
+-------------
+
 # -1.1.0-
+
+## Added
 
 ### New Roundel Patters
 - Bamboo (door window)
