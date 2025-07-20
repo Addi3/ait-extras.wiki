@@ -79,14 +79,19 @@ New Models:
 
 - Hudolin support textures
 - Hudolin monitor textures
-- Seal of rassilon textures
+- Seal of rassilon textures / function (read item tooltip)
+- hatstand tooltips are now datagened
 
 ## Fixes
 
 - Hatstand item textures are now 16x16 not 16x18 (nice one krang smh)
 - Hudolin support top (rotation is now more accurate)
+- Zirconium Oregen
 
+## Added
 
+- Candle Stands (single, small, large)
+- Small Seal Of Rassilon
 
 -------------
 
