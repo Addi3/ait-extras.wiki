@@ -103,6 +103,8 @@ New Models:
 
 ## Changed
 
+- zirconium ore / item textures
+- replaced `zirconium_alloy` with `raw_zirconium`
 
 ## Fixes
 
