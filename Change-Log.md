@@ -100,11 +100,13 @@ New Models:
 
 ## Added
 
+- More "Vanilla" exterior variants
 
 ## Changed
 
-- zirconium ore / item textures
-- replaced `zirconium_alloy` with `raw_zirconium`
+- Re-wrote exteriors (now use aits exterior datapack system)
+- Zirconium ore / item textures
+- Replaced `zirconium_alloy` with `raw_zirconium`
 
 ## Fixes
 
