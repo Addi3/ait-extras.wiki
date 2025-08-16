@@ -101,6 +101,7 @@ New Models:
 ## Added
 
 - More "Vanilla" exterior variants
+- New "Clock" exterior variant
 
 ## Changed
 
