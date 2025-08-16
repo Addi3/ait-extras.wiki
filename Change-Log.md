@@ -111,7 +111,7 @@ New Models:
 
 ## Fixes
 
-
+- Corrupted police box exterior textures
 
 
 
