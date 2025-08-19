@@ -109,6 +109,7 @@ New Models:
 - Re-wrote exteriors (now use aits exterior datapack system)
 - Zirconium ore / item textures
 - Replaced `zirconium_alloy` with `raw_zirconium`
+- Recipes are now organized into groups in the recipe book
 
 ## Fixes
 
