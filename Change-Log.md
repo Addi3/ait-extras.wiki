@@ -103,6 +103,7 @@ New Models:
 - More "Vanilla" exterior variants
 - New "Clock" exterior variant
 - New Optional Resource pack (Pan's Custom Control Labels)
+- Atomic Shredder
 
 ## Changed
 
