@@ -104,6 +104,7 @@ New Models:
 - New "Clock" exterior variant
 - New Optional Resource pack (Pan's Custom Control Labels)
 - Atomic Shredder
+- Metal Grate / Mesh blocks (stairs,slab,trapdoor,wall)
 
 ## Changed
 
