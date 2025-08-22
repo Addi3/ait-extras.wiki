@@ -105,6 +105,7 @@ New Models:
 - New Optional Resource pack (Pan's Custom Control Labels)
 - Atomic Shredder
 - Metal Grate / Mesh blocks (stairs,slab,trapdoor,wall)
+- Hudolin / Human Nature support pillars 
 
 ## Changed
 
@@ -112,6 +113,7 @@ New Models:
 - Zirconium ore / item textures
 - Replaced `zirconium_alloy` with `raw_zirconium`
 - Recipes are now organized into groups in the recipe book
+- Small Seal Of Rassilon now has off centered blockstate
 
 ## Fixes
 
