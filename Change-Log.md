@@ -109,11 +109,12 @@ New Models:
 
 ## Changed
 
-- Re-wrote exteriors (now use aits exterior datapack system)
+- Re-wrote exteriors (now use AIT's exterior datapack system)
 - Zirconium ore / item textures
 - Replaced `zirconium_alloy` with `raw_zirconium`
 - Recipes are now organized into groups in the recipe book
 - Small Seal Of Rassilon now has off centered blockstate
+- Better Seal Of Rassilon hitboxes
 
 ## Fixes
 
