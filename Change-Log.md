@@ -97,14 +97,15 @@ New Models:
 
 # -1.0.2-
 
+This patch mostly Re-writes the exteriors so they now use AIT's exterior datapack system. NOT ALL EXTERIORS ARE PORTED YET!!
 ## Added
 
 - More "Vanilla" exterior variants
 - New "Clock" exterior variant
+- New Interiors (Wooden, Custom Human Nature)
 
 ## Changed
 
-- Re-wrote exteriors (now use AIT's exterior datapack system, not all are ported!!)
 - Zirconium ore / item textures
 - Replaced `zirconium_alloy` with `raw_zirconium`
 - Recipes are now organized into groups in the recipe book
@@ -126,7 +127,6 @@ New Models:
 - Atomic Shredder
 - Metal Grate / Mesh blocks (stairs,slab,trapdoor,wall)
 - Hudolin / Human Nature support pillars 
-
 
 
 
