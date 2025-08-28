@@ -94,22 +94,17 @@ New Models:
 - Small Seal Of Rassilon
 
 -------------
-<img width="1024" height="423" alt="ait_extras_logo" src="https://github.com/user-attachments/assets/bcba0d25-b37e-48c5-aa3b-d7bc28729106" />
 
-# -1.1.0-
+# -1.0.2-
 
 ## Added
 
 - More "Vanilla" exterior variants
 - New "Clock" exterior variant
-- New Optional Resource pack (Pan's Custom Control Labels)
-- Atomic Shredder
-- Metal Grate / Mesh blocks (stairs,slab,trapdoor,wall)
-- Hudolin / Human Nature support pillars 
 
 ## Changed
 
-- Re-wrote exteriors (now use AIT's exterior datapack system)
+- Re-wrote exteriors (now use AIT's exterior datapack system, not all are ported!!)
 - Zirconium ore / item textures
 - Replaced `zirconium_alloy` with `raw_zirconium`
 - Recipes are now organized into groups in the recipe book
@@ -119,6 +114,19 @@ New Models:
 ## Fixes
 
 - Corrupted police box exterior textures
+
+-------------
+<img width="1024" height="423" alt="ait_extras_logo" src="https://github.com/user-attachments/assets/bcba0d25-b37e-48c5-aa3b-d7bc28729106" />
+
+# -1.1.0-
+
+## Added
+
+- New Optional Resource pack (Pan's Custom Control Labels)
+- Atomic Shredder
+- Metal Grate / Mesh blocks (stairs,slab,trapdoor,wall)
+- Hudolin / Human Nature support pillars 
+
 
 
 
