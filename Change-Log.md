@@ -103,6 +103,7 @@ This patch mostly Re-writes the exteriors so they now use AIT's exterior datapac
 - More "Vanilla" exterior variants
 - New "Clock" exterior variant
 - New Interiors (Wooden, Custom Human Nature)
+- New Optional Resource pack (Pan's Custom Control Labels)
 
 ## Changed
 
@@ -123,7 +124,6 @@ This patch mostly Re-writes the exteriors so they now use AIT's exterior datapac
 
 ## Added
 
-- New Optional Resource pack (Pan's Custom Control Labels)
 - Atomic Shredder
 - Metal Grate / Mesh blocks (stairs,slab,trapdoor,wall)
 - Hudolin / Human Nature support pillars 
