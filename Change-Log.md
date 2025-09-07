@@ -117,7 +117,23 @@ This patch mostly Re-writes the exteriors so they now use AIT's exterior datapac
 
 - Corrupted police box exterior textures
 
+
 -------------
+
+# -1.0.3-
+
+
+## Added
+
+- Classic sonic set (2nd doctor - 8th doctor)
+
+
+## Fixes
+
+- Vanilla Wooden variants missing door model
+
+-------------
+
 <img width="1024" height="423" alt="ait_extras_logo" src="https://github.com/user-attachments/assets/bcba0d25-b37e-48c5-aa3b-d7bc28729106" />
 
 # -1.1.0-
