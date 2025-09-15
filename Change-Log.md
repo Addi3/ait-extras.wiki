@@ -121,6 +121,7 @@ This patch mostly Re-writes the exteriors so they now use AIT's exterior datapac
 -------------
 
 # -1.0.3-
+(last minor update, this means that the next update will be 1.1.0!)
 
 
 ## Added
