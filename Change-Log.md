@@ -143,7 +143,8 @@ This patch mostly Re-writes the exteriors so they now use AIT's exterior datapac
 
 - Atomic Shredder
 - Metal Grate / Mesh blocks (stairs,slab,trapdoor,wall)
-- Hudolin / Human Nature support pillars 
+- Hudolin / Human Nature support pillars
+- ARS Egg (will be more in the future) 
 
 
 
