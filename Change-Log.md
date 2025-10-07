@@ -145,7 +145,9 @@ This patch mostly Re-writes the exteriors so they now use AIT's exterior datapac
 - Metal Grate / Mesh blocks (stairs,slab,trapdoor,wall)
 - ARS Egg (will be more in the future) 
 
+### Fixes
 
+- Roof Crystal crash
 
 ----------------
 # backburner
