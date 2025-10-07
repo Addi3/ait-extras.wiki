@@ -148,6 +148,7 @@ This patch mostly Re-writes the exteriors so they now use AIT's exterior datapac
 ### Fixes
 
 - Roof Crystal crash (thx nyx for bug testing)
+- Blocks not culling properly
 
 ----------------
 # backburner
