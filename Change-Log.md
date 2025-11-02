@@ -145,6 +145,11 @@ This patch mostly Re-writes the exteriors so they now use AIT's exterior datapac
 - Metal Grate / Mesh blocks (stairs,slab,trapdoor,wall)
 - ARS Egg (will be more in the future) 
 
+### Changes
+
+- Candle stands can now be lit and unlit (works like Minecraft candles)
+- all blocks now have proper break particles
+
 ### Fixes
 
 - Roof Crystal crash (thx nyx for bug testing)
