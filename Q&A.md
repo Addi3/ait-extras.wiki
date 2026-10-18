@@ -15,7 +15,7 @@
 - Ehh maybe, I will have to figure out how but i dont rly care for forge or neoforge :shrug:.
 
 ### How do i get access to betas?
-- Either via the AmbleLabs discord server's donator role OR via [My (Addie's) kofi](https://ko-fi.com/addi3dabaddie)!
+- Either via the AmbleLabs discord server's donator role OR via Addie's [Patreon page](https://www.patreon.com/cw/Addie_Astarr)!
 
 ### Can you add... / How do you use...?
 - You can suggest stuff on the github issues page or on the Official discord, I will also answer any questions on either site!
@@ -24,7 +24,7 @@
 - I chose that becuase, A. I didn't want to use aitplus as a name again. B. ait-extras was already a thing (ish)but didn't rly go anywhere so I technically just took it over.
 
 ### Can i make ... for the mod?
-- No, you can't make stuff for the mod. why? although I work on this mod, it is still under the amble labs group so only people in that group can commit directly to the mod.BUT if you want to make stuff like translations for the mod OR i rly rly like what you make, I'd gladly accept that but it would still be fully reviewed before being added. 
+- No, you can't make stuff for the mod. why? although I work on this mod, it is still under the amble labs group so only people in that group can commit directly to the mod. BUT if you want to make stuff like translations for the mod OR i really like what you make, I'd gladly accept that but it would still be fully reviewed before being added. 
 
 ### When is it out / is ... update out? 
 - I don't like to set official release dates so iI don't pressure / rush myself but I do post an "estimate" time on the github milestones page (here)[https://github.com/amblelabs/ait-extras/milestones].
